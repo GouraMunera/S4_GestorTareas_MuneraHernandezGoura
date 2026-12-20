@@ -21,6 +21,13 @@ export default function App() {
   const [today, setToday] = useState(todayKey);
   const newButton = useRef(null);
   const editorOrigin = useRef(null);
+  const restoreFocus = useRef(false);
+  useEffect(()=>{
+    if (!editor && restoreFocus.current) {
+      restoreFocus.current = false;
+      (editorOrigin.current?.isConnected ? editorOrigin.current : newButton.current)?.focus();
+    }
+  },[editor]);
   useEffect(() => {
     const timer = setInterval(() => setToday(todayKey()), 60000);
     return () => clearInterval(timer);
@@ -36,8 +43,8 @@ export default function App() {
   function resetFilters() { setFilters(old=>({...INITIAL,status:old.status})); setPage(1); }
   const edit = useCallback(task=>{ editorOrigin.current = document.activeElement; setEditor({ task }); }, []);
   function closeEditor() {
+    restoreFocus.current = true;
     setEditor(null);
-    (editorOrigin.current?.isConnected ? editorOrigin.current : newButton.current)?.focus();
   }
   function save(values) {
     if (editor.task) {
