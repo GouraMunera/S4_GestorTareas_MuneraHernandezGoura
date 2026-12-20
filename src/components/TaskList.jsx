@@ -1,6 +1,7 @@
+import { memo } from 'react';
 import { formatDue, isOverdue, PRIORITIES, STATUSES } from '../domain/tasks.js';
 
-function TaskItem({ task, today, onEdit, onToggle, onDelete }) {
+const TaskItem = memo(function TaskItem({ task, today, onEdit, onToggle, onDelete }) {
   return <li className={'task '+(task.status==='done'?'completed':'')} data-task-row>
     <input className="task-check" type="checkbox" checked={task.status==='done'}
       aria-label={(task.status==='done'?'Reabrir: ':'Completar: ')+task.title} onChange={()=>onToggle(task.id)}/>
@@ -18,7 +19,7 @@ function TaskItem({ task, today, onEdit, onToggle, onDelete }) {
       <button className="text-action delete" aria-label={'Eliminar: '+task.title} onClick={()=>onDelete(task)}>Eliminar</button>
     </div>
   </li>;
-}
+});
 
 export default function TaskList({ tasks, today, onEdit, onToggle, onDelete }) {
   if (!tasks.length) return <div className="empty"><h3>No hay tareas para mostrar</h3><p>Crea una tarea o cambia los filtros.</p></div>;

@@ -113,3 +113,5 @@ textarea { resize: vertical; }
   .footer { padding: 15px 16px; }
 }
 @media (max-width: 360px) { .heading { flex-wrap: wrap; } }
+.pagination { display: flex; justify-content: space-between; align-items: center; gap: 9px; margin-top: 18px; font-size: 13px; color: #555967; }
+.pagination .button { font-weight: normal; }
