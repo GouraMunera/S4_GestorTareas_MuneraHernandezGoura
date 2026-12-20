@@ -13,7 +13,7 @@ export default function Sidebar({ counts, status, onChange }) {
         <span>{label}</span><span className="nav-count" data-count={value}>{counts[value]}</span>
       </button>)}
     </nav>
-    <section className="progress" aria-label="Progreso de tareas">
+    <section className="progress-overview" aria-label="Progreso de tareas">
       <h2>Progreso general</h2>
       <p><strong>{percentage}%</strong> completado</p>
       <progress value={counts.done} max={counts.all || 1} aria-label="Tareas completadas"/>
