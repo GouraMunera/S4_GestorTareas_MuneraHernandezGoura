@@ -1,0 +1,37 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> gestor-tareas-goura-s4@1.0.0 test:coverage
+> vitest run --coverage
+
+
+ RUN  v4.1.12 /workspace/scratch/4f67b615a8fa/Gestor_Tareas_Goura_S4
+      Coverage enabled with v8
+
+
+ Test Files  3 passed (3)
+      Tests  42 passed (42)
+   Start at  17:41:55
+   Duration  2.57s (transform 189ms, setup 417ms, import 290ms, tests 1.63s, environment 1.00s)
+
+ % Coverage report from v8
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   97.24 |    92.56 |   96.47 |   98.15 |                   
+ src               |    98.5 |    90.47 |   96.15 |     100 |                   
+  App.jsx          |    98.5 |    90.47 |   96.15 |     100 | 28,54             
+ src/components    |   95.08 |    89.13 |   94.11 |   97.95 |                   
+  DeleteDialog.jsx |   83.33 |       50 |      75 |     100 | 10                
+  TaskEditor.jsx   |      96 |    77.77 |    92.3 |   94.44 | 35                
+ src/domain        |     100 |    94.52 |     100 |     100 |                   
+  tasks.js         |     100 |    92.72 |     100 |     100 | 24-26,61          
+ src/hooks         |   84.61 |      100 |     100 |      80 |                   
+  useTasks.js      |   84.61 |      100 |     100 |      80 | 7,15              
+-------------------|---------|----------|---------|---------|-------------------
+
+=============================== Coverage summary ===============================
+Statements   : 97.24% ( 212/218 )
+Branches     : 92.56% ( 137/148 )
+Functions    : 96.47% ( 82/85 )
+Lines        : 98.15% ( 160/163 )
+================================================================================

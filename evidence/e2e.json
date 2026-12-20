@@ -1,0 +1,78 @@
+{
+  "generatedAt": "2026-12-20T23:42:01.012Z",
+  "browser": "158.0.8127.0",
+  "results": [
+    {
+      "name": "Inicio y lista de ejemplo",
+      "status": "passed",
+      "ms": 188
+    },
+    {
+      "name": "Accesibilidad de la pantalla principal",
+      "status": "passed",
+      "ms": 221
+    },
+    {
+      "name": "Creación, validación y edición de tareas",
+      "status": "passed",
+      "ms": 420
+    },
+    {
+      "name": "Completar, reabrir, filtrar y persistir",
+      "status": "passed",
+      "ms": 193
+    },
+    {
+      "name": "Confirmación de eliminación y foco con Escape",
+      "status": "passed",
+      "ms": 224
+    },
+    {
+      "name": "Formulario manejable con teclado y devolución del foco",
+      "status": "passed",
+      "ms": 52
+    },
+    {
+      "name": "Paginación de listas grandes",
+      "status": "passed",
+      "ms": 140
+    },
+    {
+      "name": "Vista móvil sin desbordamiento y fondo blanco en modo oscuro",
+      "status": "passed",
+      "ms": 425
+    },
+    {
+      "name": "Ausencia de errores JavaScript no controlados",
+      "status": "passed",
+      "ms": 1
+    }
+  ],
+  "accessibility": [
+    {
+      "name": "Escritorio",
+      "passes": 22,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "Formulario",
+      "passes": 23,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "Confirmación",
+      "passes": 11,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "Móvil",
+      "passes": 22,
+      "violations": [],
+      "incomplete": []
+    }
+  ],
+  "pageErrors": []
+}

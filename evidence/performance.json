@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-20T23:42:10.351Z",
+  "browser": "158.0.8127.0",
+  "node": "v24.24.0",
+  "scenario": "Lista sintética de 1000 tareas (prueba de estrés), 1365×900; 1 calentamiento, 7 mediciones alternadas por versión, contexto nuevo por medición. Tiempo de inicio: navegación hasta dos frames tras detectar filas; búsqueda: desde antes de fill hasta dos frames tras el resultado. Es una aproximación de UI, no Lighthouse ni garantía universal.",
+  "baselineRef": "867c27e",
+  "summary": {
+    "before": {
+      "firstRowsPaint": 200.2,
+      "rows": 1000,
+      "nodes": 12068,
+      "filterMs": 122.3,
+      "filteredRows": 100
+    },
+    "after": {
+      "firstRowsPaint": 72.9,
+      "rows": 10,
+      "nodes": 192,
+      "filterMs": 57,
+      "filteredRows": 10
+    }
+  },
+  "raw": {
+    "before": [
+      {
+        "firstRowsPaint": 241,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 122.30000000004657,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 200.20000000006985,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 103.30000000004657,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 188.59999999997672,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 110.40000000002328,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 240.80000000004657,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 147.59999999997672,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 230.59999999997672,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 134.5,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 192.39999999990687,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 109,
+        "filteredRows": 100
+      },
+      {
+        "firstRowsPaint": 195.5,
+        "rows": 1000,
+        "nodes": 12068,
+        "filterMs": 141.69999999995343,
+        "filteredRows": 100
+      }
+    ],
+    "after": [
+      {
+        "firstRowsPaint": 84,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 57,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 79.69999999995343,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 62.300000000046566,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 71.69999999995343,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 59.5,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 74.5,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 54.699999999953434,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 68.29999999993015,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 55.40000000002328,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 66,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 54.5,
+        "filteredRows": 10
+      },
+      {
+        "firstRowsPaint": 72.89999999990687,
+        "rows": 10,
+        "nodes": 192,
+        "filterMs": 66.80000000004657,
+        "filteredRows": 10
+      }
+    ]
+  }
+}
