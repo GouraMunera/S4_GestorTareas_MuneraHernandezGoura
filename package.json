@@ -1,0 +1,37 @@
+{
+  "name": "gestor-tareas-goura-s4",
+  "version": "1.0.0",
+  "description": "Gestor de tareas personales, semana 4",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:performance": "node scripts/benchmark.mjs",
+    "build:preview": "npm run build && node scripts/create-preview.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.15",
+    "@vitejs/plugin-react": "5.2.0",
+    "@vitest/coverage-v8": "4.1.12",
+    "axe-core": "4.14.1",
+    "jsdom": "26.1.0",
+    "playwright": "1.66.1",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
