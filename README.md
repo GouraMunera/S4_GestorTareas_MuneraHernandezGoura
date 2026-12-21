@@ -91,10 +91,10 @@ El script compara la primera versión funcional con la versión compilada actual
 
 ## Publicación
 
-Generar la versión de producción con `npm run build` y subir manualmente la carpeta `dist/` a Netlify. El proyecto no contiene configuración específica de alojamiento. El ZIP incluye el historial Git local con los commits de desarrollo; el repositorio remoto se crea y configura por separado.
+Generar la versión de producción con `npm run build` y subir manualmente la carpeta `dist/` a Netlify. El proyecto no contiene configuración específica de alojamiento. El código del proyecto está disponible en el repositorio indicado abajo.
 
-- **Repositorio GitHub:** pendiente de publicación.
-- **Aplicación en Netlify:** pendiente de publicación.
+- **Repositorio GitHub:** https://github.com/GouraMunera/S4_GestorTareas_MuneraHernandezGoura
+- **Aplicación en Netlify:** https://unrivaled-sorbet-3a191f.netlify.app
 - **Video de demostración y recorrido por el código:** pendiente de grabación.
 
 Completar los enlaces en el README y en el Word antes de la entrega.
