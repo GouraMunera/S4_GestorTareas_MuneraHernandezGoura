@@ -4,7 +4,7 @@
 **Curso:** JavaScript Avanzado y Frameworks Frontend  
 **Actividad:** Semana 4 — Despliegue final con documentación técnica
 
-Aplicación web para organizar tareas personales. Permite registrar, editar, completar, reabrir y eliminar tareas, con prioridad, estado, descripción opcional y fecha límite opcional. Los filtros muestran tareas pendientes, en curso, completadas o vencidas. Incluye búsqueda y un indicador de progreso general.
+Hola, esta es una aplicación web para organizar tareas personales. Permite registrar, editar, completar, reabrir y eliminar tareas, con prioridad, estado, descripción opcional y fecha límite opcional. Los filtros muestran tareas pendientes, en curso, completadas o vencidas. Incluye búsqueda y un indicador de progreso general.
 
 Los datos se guardan en el navegador mediante LocalStorage. No necesita una cuenta ni un servidor de datos. En la primera apertura incluye seis tareas de ejemplo. El diseño es adaptable, con fondo blanco y detalles azules y morados.
 
@@ -18,14 +18,14 @@ El almacenamiento de los archivos locales depende del navegador. Si no permite g
 
 Node.js 20.19 o superior (recomendado Node.js 22 actualizado), npm y un navegador moderno.
 
-Abre en Visual Studio Code la carpeta donde está `package.json`. En la terminal ejecuta:
+Abra en Visual Studio Code la carpeta donde está `package.json`. En la terminal ejecuta:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Abre la dirección que indique Vite, normalmente http://127.0.0.1:5173/. Los cambios guardados en `src/` se reflejan en esta vista. En Windows también puedes usar `INICIAR_TAREAS.bat`.
+Abre la dirección que indique Vite, normalmente http://127.0.0.1:5173/. Los cambios guardados en `src/` se reflejan en esta vista. En Windows también puede usar `INICIAR_TAREAS.bat`.
 
 Para compilar la aplicación y probar la versión de producción:
 
