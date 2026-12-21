@@ -95,9 +95,8 @@ Generar la versión de producción con `npm run build` y subir manualmente la ca
 
 - **Repositorio GitHub:** https://github.com/GouraMunera/S4_GestorTareas_MuneraHernandezGoura
 - **Aplicación en Netlify:** https://unrivaled-sorbet-3a191f.netlify.app
-- **Video de demostración y recorrido por el código:** pendiente de grabación.
+- **Video de demostración y recorrido por el código:** https://cdn.creativeclaw.co/u/8f833028/videos/fd4350a2-a793-4129-9fc9-d046c3318cd0.mp4
 
-Completar los enlaces en el README y en el Word antes de la entrega.
 
 ## Limitaciones
 
